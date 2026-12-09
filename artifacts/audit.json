@@ -1,0 +1,198 @@
+{
+  "reference_run_id": "pca95-k10-s42",
+  "disclosure": "Post-hoc evaluation only: these dataset reference labels were not inputs to feature extraction, scaling, PCA, K-Means, sampling, K selection, variance selection or cluster descriptions.",
+  "metrics": {
+    "adjusted_rand_index": 0.2990348111973249,
+    "normalized_mutual_information": 0.4290387741377998,
+    "homogeneity": 0.4165384852021679,
+    "completeness": 0.4423125405560962
+  },
+  "holdout_metrics": {
+    "adjusted_rand_index": 0.32179146484538385,
+    "normalized_mutual_information": 0.4418319467549971,
+    "homogeneity": 0.4279411488390713,
+    "completeness": 0.45665477753267936
+  },
+  "reference_classes": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "contingency": [
+    {
+      "cluster": 0,
+      "counts": {
+        "AnnualCrop": 87,
+        "Forest": 34,
+        "HerbaceousVegetation": 120,
+        "Highway": 50,
+        "Industrial": 1,
+        "Pasture": 296,
+        "PermanentCrop": 8,
+        "Residential": 68,
+        "River": 99,
+        "SeaLake": 638
+      },
+      "total": 1401
+    },
+    {
+      "cluster": 1,
+      "counts": {
+        "AnnualCrop": 10,
+        "Forest": 0,
+        "HerbaceousVegetation": 151,
+        "Highway": 94,
+        "Industrial": 1580,
+        "Pasture": 0,
+        "PermanentCrop": 62,
+        "Residential": 585,
+        "River": 31,
+        "SeaLake": 0
+      },
+      "total": 2513
+    },
+    {
+      "cluster": 2,
+      "counts": {
+        "AnnualCrop": 17,
+        "Forest": 2251,
+        "HerbaceousVegetation": 19,
+        "Highway": 23,
+        "Industrial": 0,
+        "Pasture": 179,
+        "PermanentCrop": 1,
+        "Residential": 0,
+        "River": 83,
+        "SeaLake": 452
+      },
+      "total": 3025
+    },
+    {
+      "cluster": 3,
+      "counts": {
+        "AnnualCrop": 411,
+        "Forest": 73,
+        "HerbaceousVegetation": 702,
+        "Highway": 872,
+        "Industrial": 0,
+        "Pasture": 1020,
+        "PermanentCrop": 359,
+        "Residential": 21,
+        "River": 1426,
+        "SeaLake": 48
+      },
+      "total": 4932
+    },
+    {
+      "cluster": 4,
+      "counts": {
+        "AnnualCrop": 1122,
+        "Forest": 0,
+        "HerbaceousVegetation": 168,
+        "Highway": 139,
+        "Industrial": 5,
+        "Pasture": 1,
+        "PermanentCrop": 620,
+        "Residential": 6,
+        "River": 45,
+        "SeaLake": 1
+      },
+      "total": 2107
+    },
+    {
+      "cluster": 5,
+      "counts": {
+        "AnnualCrop": 215,
+        "Forest": 0,
+        "HerbaceousVegetation": 96,
+        "Highway": 108,
+        "Industrial": 167,
+        "Pasture": 0,
+        "PermanentCrop": 270,
+        "Residential": 127,
+        "River": 1,
+        "SeaLake": 0
+      },
+      "total": 984
+    },
+    {
+      "cluster": 6,
+      "counts": {
+        "AnnualCrop": 0,
+        "Forest": 0,
+        "HerbaceousVegetation": 0,
+        "Highway": 1,
+        "Industrial": 0,
+        "Pasture": 0,
+        "PermanentCrop": 0,
+        "Residential": 0,
+        "River": 1,
+        "SeaLake": 1257
+      },
+      "total": 1259
+    },
+    {
+      "cluster": 7,
+      "counts": {
+        "AnnualCrop": 402,
+        "Forest": 0,
+        "HerbaceousVegetation": 803,
+        "Highway": 214,
+        "Industrial": 9,
+        "Pasture": 42,
+        "PermanentCrop": 398,
+        "Residential": 109,
+        "River": 52,
+        "SeaLake": 6
+      },
+      "total": 2035
+    },
+    {
+      "cluster": 8,
+      "counts": {
+        "AnnualCrop": 146,
+        "Forest": 2,
+        "HerbaceousVegetation": 192,
+        "Highway": 41,
+        "Industrial": 3,
+        "Pasture": 43,
+        "PermanentCrop": 152,
+        "Residential": 0,
+        "River": 48,
+        "SeaLake": 16
+      },
+      "total": 643
+    },
+    {
+      "cluster": 9,
+      "counts": {
+        "AnnualCrop": 4,
+        "Forest": 0,
+        "HerbaceousVegetation": 174,
+        "Highway": 498,
+        "Industrial": 204,
+        "Pasture": 3,
+        "PermanentCrop": 156,
+        "Residential": 1471,
+        "River": 191,
+        "SeaLake": 0
+      },
+      "total": 2701
+    }
+  ],
+  "notes": [
+    "Cluster numbers are arbitrary and are not ten-class predictions.",
+    "ARI and NMI are agreement measures, not classification accuracy.",
+    "The audit was generated only after the reference study and model were saved.",
+    "No class-balanced sampling or class-informed tuning was performed."
+  ],
+  "frozen_study_sha256": "b3013645add71d8d761942a95e3d21176a1977619545946b261c1d63cbeb8db3",
+  "created_at": "2026-11-06T11:34:43.745299+00:00"
+}
